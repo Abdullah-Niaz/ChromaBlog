@@ -1,0 +1,26 @@
+# Python / Django Core
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.env
+db.sqlite3
+/media/
+/static/
+
+# Frontend / Node / React (Vite)
+frontend/node_modules/
+frontend/dist/
+frontend/.eslintcache
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# OS / IDE specific
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.orig
